@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- REQUIRED FOR DEVICE SIZE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Rent Splitter</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Smart Rent Splitter</h1>
+
+    <label>Month</label>
+    <select id="month">
+        <option>January</option><option>February</option><option>March</option>
+        <option>April</option><option>May</option><option>June</option>
+        <option>July</option><option>August</option><option>September</option>
+        <option>October</option><option>November</option><option>December</option>
+    </select>
+
+    <label>Year</label>
+    <select id="year">
+        
+        <option>2023</option>
+        <option>2024</option>
+        <option>2025</option>
+        <option>2026</option>
+        <option>2027</option>
+        <option>2028</option>
+        <option>2029</option>
+    </select>
+
+    <h2>Roommates</h2>
+    <div id="roommates"></div>
+    <button onclick="addRoommate()">+ Add Roommate</button>
+
+    <h2>Expenses</h2>
+    <div id="expenses"></div>
+    <button onclick="addExpense()">+ Add Expense</button>
+
+<button class="calculate-btn" onclick="calculateRent()">
+    Calculate
+</button>
+
+<div id="result"></div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

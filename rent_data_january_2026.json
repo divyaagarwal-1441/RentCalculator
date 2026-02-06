@@ -1,0 +1,15 @@
+{
+    "month": "january",
+    "year": "2026",
+    "roommates": {
+        "Sumit": 4000,
+        "Disha": 4000,
+        "Divya": 4000,
+        "Atul": 4000
+    },
+    "expenses": {
+        "food": 8000,
+        "electricity": 5000,
+        "laundry": 3000
+    }
+}
